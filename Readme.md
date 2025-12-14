@@ -1,5 +1,5 @@
 # 💫 About Me:
-Soy estudiante de la Tecnicatura en Desarrollo Web, apasionada por la tecnología y el aprendizaje constante.<br>Actualmente me estoy formando también en ciberseguridad, disfrutando de explorar ambas áreas mientras desarrollo mis habilidades técnicas y creativas, con el objetivo de crecer profesionalmente y enfrentar nuevos desafíos.
+Soy estudiante de la Tecnicatura en Desarrollo Web, apasionada por la tecnología y el aprendizaje constante.<br>Disfruto de desarrollar mis habilidades técnicas y de resolución de problemas, con el objetivo de crecer profesionalmente y enfrentar nuevos desafíos.
 
 
 ## 🌐 Socials:
